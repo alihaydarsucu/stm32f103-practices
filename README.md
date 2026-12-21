@@ -84,3 +84,9 @@ FreeRTOS'u HAL üzerinde kurar (CMSIS-RTOS v2). Ayrı görevlerle **LD2 2 Hz** b
 - Paylaşımlı iskelet: `common/` (startup, HAL it, linker script), `Drivers/` (HAL/CMSIS)
 - Ortak derleme yapısı: `tools/build.mk`, `tools/toolchain.mk`; tüm fazlar kök `Makefile` ile derlenir
 - Tüm fazları derlemek için: `make` — yalnızca birini derlemek için: `make -C <faz>`
+
+## Lisans
+
+[MITNC-1.0](LICENSE): Anthropic, PBC ve bağlı şirketleri dışında herkese MIT benzeri koşullar. Kaynağı açık (source-available) bir lisanstır; OSI onaylı açık kaynak lisansı değildir.
+
+Lisans yalnızca bu depo için yazılan kod ve notları kapsar. `Drivers/` (ST HAL, CMSIS), `07_FreeRTOS/Middlewares/` (FreeRTOS) ve STM32CubeIDE'nin ürettiği dosyalar kendi lisanslarını korur.
